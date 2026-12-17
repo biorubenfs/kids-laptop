@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { GameShell } from '../components/GameShell';
 import { StarIcon } from '../components/icons';
-import { useSettings, type LetterCase } from '../store/settings';
+import { useSettings, type LetterCase, type OnScreenKeyboardMode } from '../store/settings';
 import { pickVoice, speak } from '../audio/speech';
 import type { Lang } from '../content/letters';
 
@@ -67,6 +67,17 @@ export function Parents() {
           </Row>
           <Row label={t('parents.keyHint')}>
             <Seg<boolean> value={s.keyHint} onChange={(keyHint) => s.set({ keyHint })} options={[{ v: true, label: t('parents.yes') }, { v: false, label: t('parents.no') }]} />
+          </Row>
+          <Row label={t('parents.onScreenKeyboard')}>
+            <Seg<OnScreenKeyboardMode>
+              value={s.onScreenKeyboard}
+              onChange={(onScreenKeyboard) => s.set({ onScreenKeyboard })}
+              options={[
+                { v: 'auto', label: t('parents.auto') },
+                { v: 'on', label: t('parents.yes') },
+                { v: 'off', label: t('parents.no') },
+              ]}
+            />
           </Row>
           <Row label={t('parents.maxNumber')}>
             <Seg<5 | 10> value={s.maxNumber} onChange={(maxNumber) => s.set({ maxNumber })} options={[{ v: 5, label: '5' }, { v: 10, label: '10' }]} />

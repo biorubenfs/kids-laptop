@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware';
 import type { Lang } from '../content/letters';
 
 export type LetterCase = 'upper' | 'lower' | 'both';
+export type OnScreenKeyboardMode = 'auto' | 'on' | 'off';
 export type Screen = 'home' | 'parents' | GameId;
 export type GameId =
   | 'magicKeyboard'
@@ -22,9 +23,10 @@ interface SettingsState {
   voice: boolean;
   keyHint: boolean;
   maxNumber: 5 | 10;
+  onScreenKeyboard: OnScreenKeyboardMode;
   stars: number;
   setLang: (lang: Lang) => void;
-  set: (patch: Partial<Pick<SettingsState, 'letterCase' | 'voice' | 'keyHint' | 'maxNumber'>>) => void;
+  set: (patch: Partial<Pick<SettingsState, 'letterCase' | 'voice' | 'keyHint' | 'maxNumber' | 'onScreenKeyboard'>>) => void;
   addStars: (n: number) => void;
   resetProgress: () => void;
 }
@@ -37,6 +39,7 @@ export const useSettings = create<SettingsState>()(
       voice: true,
       keyHint: true,
       maxNumber: 10,
+      onScreenKeyboard: 'auto',
       stars: 0,
       setLang: (lang) => set({ lang }),
       set: (patch) => set(patch),

@@ -93,7 +93,9 @@
     "testSay": "Hi! I'm Pixi.",
     "reset": "Reset progress",
     "back": "Back",
-    "robotVoice": "This voice may sound robotic. For the best voice, use Google Chrome with internet."
+    "robotVoice": "This voice may sound robotic. For the best voice, use Google Chrome with internet.",
+    "onScreenKeyboard": "On-screen keyboard",
+    "auto": "Auto"
   },
   "firstLetter": {
     "prompt": "What letter does it start with?",
@@ -154,5 +156,15 @@
     "doneSay": "{{great}} It is {{shape}}!",
     "hint": "Find number {{n}}",
     "closing": "Almost there! Press {{n}}"
+  },
+  "osk": {
+    "label": "Keyboard",
+    "backspace": "Backspace",
+    "enter": "Enter",
+    "space": "Space",
+    "left": "Left",
+    "up": "Up",
+    "down": "Down",
+    "right": "Right"
   }
 }

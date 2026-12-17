@@ -93,7 +93,9 @@
     "testSay": "¡Hola! Soy Pixi.",
     "reset": "Borrar progreso",
     "back": "Volver",
-    "robotVoice": "Esta voz puede sonar robótica. Para la mejor voz, usa Google Chrome con internet."
+    "robotVoice": "Esta voz puede sonar robótica. Para la mejor voz, usa Google Chrome con internet.",
+    "onScreenKeyboard": "Teclado en pantalla",
+    "auto": "Auto"
   },
   "firstLetter": {
     "prompt": "¿Con qué letra empieza?",
@@ -154,5 +156,15 @@
     "doneSay": "{{great}} ¡Es {{shape}}!",
     "hint": "Busca el número {{n}}",
     "closing": "¡Ya casi! Pulsa el {{n}}"
+  },
+  "osk": {
+    "label": "Teclado",
+    "backspace": "Borrar",
+    "enter": "Intro",
+    "space": "Espacio",
+    "left": "Izquierda",
+    "up": "Arriba",
+    "down": "Abajo",
+    "right": "Derecha"
   }
 }
