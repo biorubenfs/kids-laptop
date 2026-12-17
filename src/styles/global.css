@@ -1,0 +1,214 @@
+:root {
+  --ink: #1e2a55;
+  --ink-soft: #4a5580;
+  --shell: #2f55d4;
+  --bezel-dark: #0f1733;
+  --page: #e8eefb;
+  --cream: #fff8e7;
+  --white: #ffffff;
+  --line: #e3e8f7;
+  --line-strong: #c9d3f0;
+
+  --coral-bg: #ffd3cc;
+  --coral-ink: #8a1f12;
+  --coral-line: #f2a094;
+  --teal: #16b3a3;
+  --teal-dark: #0b7f74;
+  --teal-bg: #cdefea;
+  --teal-ink: #0b5e56;
+  --violet: #7b4fd6;
+  --violet-bg: #e2d9fb;
+  --violet-ink: #4a2a9e;
+  --sun-bg: #ffe08a;
+  --sun-ink: #5a3b00;
+  --sun-line: #e9bd3a;
+
+  --ui-font: 'Fredoka', system-ui, sans-serif;
+  --letter-font: 'Andika', 'Fredoka', system-ui, sans-serif;
+  --emoji-font: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--page);
+  font-family: var(--ui-font);
+  color: var(--ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+button { font-family: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 4px solid var(--teal-dark); outline-offset: 3px; }
+
+.letter { font-family: var(--letter-font); }
+.emoji { font-family: var(--emoji-font); line-height: 1; }
+
+/* ---------- Escenario escalado y marco del portátil ---------- */
+
+.viewport {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  width: 1280px;
+  height: 800px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+}
+
+.laptop {
+  width: 1232px;
+  background: var(--shell);
+  border: 4px solid var(--bezel-dark);
+  border-radius: 52px;
+  padding: 18px 52px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.camera { display: flex; gap: 8px; align-items: center; }
+.camera span:first-child { width: 12px; height: 12px; border-radius: 6px; background: var(--bezel-dark); }
+.camera span:last-child { width: 8px; height: 8px; border-radius: 4px; background: #9bf0b5; }
+
+.screen {
+  width: 1120px;
+  height: 640px;
+  border: 6px solid var(--bezel-dark);
+  border-radius: 22px;
+  background: var(--cream);
+  overflow: hidden;
+  position: relative;
+}
+
+.bezel-bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 8px 0;
+}
+.bezel-bottom .brand { font-size: 18px; font-weight: 700; letter-spacing: 4px; color: var(--white); }
+
+.laptop-base {
+  width: 1264px;
+  height: 26px;
+  background: #b8c3e3;
+  border-radius: 4px 4px 30px 30px;
+  display: flex;
+  justify-content: center;
+}
+.laptop-base span { width: 180px; height: 9px; background: #97a4cc; border-radius: 0 0 10px 10px; }
+
+/* ---------- Pantallas ---------- */
+
+.screen-body {
+  position: absolute;
+  inset: 0;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.topbar { display: flex; align-items: center; gap: 16px; min-height: 56px; }
+.topbar h1 { margin: 0; font-size: 32px; font-weight: 700; flex: 1; line-height: 1.1; }
+
+.icon-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: var(--white);
+  border: 3px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.stars-pill { background: var(--sun-bg); color: var(--sun-ink); }
+
+.segmented { display: flex; background: var(--line); border-radius: 999px; padding: 4px; }
+.segmented button {
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 18px;
+  font-weight: 600;
+  min-width: 56px;
+  height: 44px;
+  padding: 0 14px;
+}
+.segmented button[aria-pressed='true'] { background: var(--ink); color: var(--white); }
+
+.progress-dots { display: flex; gap: 8px; }
+.progress-dots span { width: 22px; height: 22px; border-radius: 11px; border: 3px solid var(--teal-dark); background: var(--white); }
+.progress-dots span.done { background: var(--teal); }
+
+.hint { margin: 0; font-size: 22px; color: var(--ink-soft); text-align: center; }
+
+.keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: var(--white);
+  border: 2px solid var(--line-strong);
+  border-bottom-width: 5px;
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--ink);
+  vertical-align: middle;
+  margin: 0 4px;
+}
+
+/* ---------- Animaciones ---------- */
+
+@keyframes pop { from { transform: scale(0.6); opacity: 0.2; } to { transform: scale(1); opacity: 1; } }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-12px); } 40% { transform: translateX(12px); } 60% { transform: translateX(-8px); } 80% { transform: translateX(8px); } }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+
+.pop { animation: pop 0.35s ease-out; }
+.shake { animation: shake 0.45s ease-in-out; }
+.bounce { animation: bounce 0.6s ease-in-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pop, .shake, .bounce, .pixi.talking { animation: none !important; }
+}
+
+/* Trazos que se dibujan solos (¿Cómo se escribe?, Une los puntos) */
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+.draw-stroke { stroke-dasharray: 1; stroke-dashoffset: 0; animation-name: draw; animation-timing-function: ease-in-out; animation-fill-mode: both; }
+.appear { animation-name: appear; animation-duration: 0.2s; animation-fill-mode: both; }
+.pulse { animation: pulse 1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: reduce) {
+  .draw-stroke, .appear, .pulse { animation: none !important; }
+}

@@ -1,0 +1,158 @@
+{
+  "app": {
+    "title": "My Magic Computer",
+    "hello": "Hi! What shall we play today?",
+    "brand": "MY MAGIC COMPUTER"
+  },
+  "home": {
+    "soon": "Soon",
+    "hint": "Use the arrows and press ENTER",
+    "welcome": "Hi! Pick a game with the arrows and press enter."
+  },
+  "tags": {
+    "letters": "Letters",
+    "sounds": "Sounds",
+    "watch": "Watch",
+    "read": "Read",
+    "write": "Write",
+    "numbers": "Numbers"
+  },
+  "games": {
+    "magicKeyboard": "Magic keyboard",
+    "letterSound": "Which letter is it?",
+    "firstLetter": "What does it start with?",
+    "howToWrite": "How do you write it?",
+    "letterPairs": "Letter pairs",
+    "syllables": "Blend the sounds",
+    "buildWord": "Build the word",
+    "countAndPress": "Count and press",
+    "fillBasket": "Fill the basket",
+    "connectDots": "Connect the dots"
+  },
+  "common": {
+    "home": "Back to start",
+    "listen": "Listen again",
+    "round": "Round {{n}} of {{total}}",
+    "great": [
+      "Well done!",
+      "Great!",
+      "Fantastic!",
+      "Hooray!"
+    ],
+    "tryAgain": "Almost! Try again.",
+    "finished": "You did it!",
+    "finishedSay": "You did it! You won {{n}} stars.",
+    "again": "Press ENTER to play again",
+    "escHome": "ESC to go back"
+  },
+  "magicKeyboard": {
+    "prompt": "Press any letter or number",
+    "promptSay": "Press any letter or number on the keyboard!",
+    "letterSay": "{{letter}}. {{letter}} is for {{word}}",
+    "of": "{{letter}} is for"
+  },
+  "letterSound": {
+    "prompt": "Listen. Which letter is it?",
+    "say": "Which letter makes this sound? {{sound}}... like in {{word}}.",
+    "pressKey": "Press the letter on your keyboard",
+    "repeat": "SPACE to listen again",
+    "wrongSay": "That is {{letter}}. Try again!",
+    "rightSay": "{{great}} {{letter}} is for {{word}}."
+  },
+  "count": {
+    "countPrompt": "Press SPACE to count",
+    "askPrompt": "How many {{things}} are there?",
+    "askSay": "How many {{things}} are there? Type the number.",
+    "introSay": "Let's count {{things}}. Press space to count each one.",
+    "typeNumber": "Type the number on the keyboard",
+    "counted": "{{n}} so far",
+    "rightSay": "{{great}} There are {{n}} {{things}}.",
+    "wrongSay": "Hmm, it's not {{n}}. Let's count again together!",
+    "countAgain": "Press SPACE to count"
+  },
+  "parents": {
+    "title": "Grown-ups area",
+    "lockLabel": "Grown-ups area: hold for 3 seconds",
+    "hold": "Keep holding…",
+    "settings": "Settings",
+    "language": "Idioma / Language",
+    "letterCase": "Letters",
+    "upper": "UPPERCASE",
+    "lower": "lowercase",
+    "both": "Both",
+    "voice": "Pixi's voice",
+    "keyHint": "Key hint",
+    "maxNumber": "Numbers up to",
+    "yes": "Yes",
+    "no": "No",
+    "progress": "Progress",
+    "stars": "Stars earned",
+    "voiceInfo": "Voice in use: {{voice}}",
+    "noVoice": "No voice found for this language. Install system voices or use Chrome.",
+    "testVoice": "Test voice",
+    "testSay": "Hi! I'm Pixi.",
+    "reset": "Reset progress",
+    "back": "Back",
+    "robotVoice": "This voice may sound robotic. For the best voice, use Google Chrome with internet."
+  },
+  "firstLetter": {
+    "prompt": "What letter does it start with?",
+    "say": "What letter does {{word}} start with?",
+    "rightSay": "{{great}} {{word}} starts with {{letter}}.",
+    "wrongSay": "{{word}} does not start with {{letter}}. Listen: {{word}}.",
+    "pressKey": "Press the letter on your keyboard",
+    "repeat": "SPACE to listen again"
+  },
+  "howToWrite": {
+    "prompt": "Press a letter or a number",
+    "letterSay": "This is how you write {{letter}}.",
+    "digitSay": "This is how you write {{n}}.",
+    "repeat": "SPACE to watch again",
+    "again": "Again",
+    "slower": "Slower",
+    "faster": "Normal",
+    "strokes": "{{n}} strokes",
+    "oneStroke": "1 stroke"
+  },
+  "letterPairs": {
+    "prompt": "Find the pairs: big letter and small letter",
+    "hint": "Arrows to move · ENTER to flip",
+    "introSay": "Find the pairs: each big letter with its small letter. Use the arrows and press enter.",
+    "matchSay": "A pair! Big {{letter}} and small {{letter}}.",
+    "noMatchSay": "Not a pair. Remember where they are!"
+  },
+  "syllables": {
+    "prompt": "Blend the sounds. Which picture is it?",
+    "introSay": "Blend with me: {{parts}}. Which picture is it?",
+    "hint": "SPACE to listen · arrows or 1, 2, 3 to choose · ENTER",
+    "rightSay": "{{great}} {{parts}}: {{word}}!",
+    "wrongSay": "That is {{word}}. Try again!"
+  },
+  "buildWord": {
+    "promptOne": "Type the missing letter",
+    "promptAll": "Type the whole word",
+    "sayOne": "{{word}}. Which letter is missing?",
+    "sayAll": "{{word}}. Type it on the keyboard!",
+    "rightSay": "{{great}} {{word}}.",
+    "wrongSay": "That is {{letter}}. Listen: {{word}}.",
+    "repeat": "SPACE to listen again"
+  },
+  "fillBasket": {
+    "prompt": "Put {{n}} {{things}} in the basket",
+    "say": "Put {{n}} {{things}} in the basket. Press space to drop one, and enter when you finish.",
+    "hint": "SPACE: drop · BACKSPACE: take out · ENTER: done!",
+    "rightSay": "{{great}} There are {{n}} {{things}} in the basket.",
+    "tooFew": "There are {{have}}. {{diff}} more!",
+    "tooMany": "There are {{have}}. That is {{diff}} too many. Press backspace to take one out.",
+    "inBasket": "In the basket: {{n}}"
+  },
+  "connectDots": {
+    "prompt": "Press the numbers in order",
+    "firstSay": "Connect the dots. Press 1.",
+    "nextSay": "Now {{n}}.",
+    "wrongSay": "That is {{n}}. Find {{next}}.",
+    "doneSay": "{{great}} It is {{shape}}!",
+    "hint": "Find number {{n}}",
+    "closing": "Almost there! Press {{n}}"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "app": {
+    "title": "Mi Ordenador Mágico",
+    "hello": "¡Hola! ¿A qué jugamos hoy?",
+    "brand": "MI ORDENADOR MÁGICO"
+  },
+  "home": {
+    "soon": "Pronto",
+    "hint": "Usa las flechas y pulsa INTRO",
+    "welcome": "¡Hola! Elige un juego con las flechas y pulsa intro."
+  },
+  "tags": {
+    "letters": "Letras",
+    "sounds": "Sonidos",
+    "watch": "Mirar",
+    "read": "Leer",
+    "write": "Escribir",
+    "numbers": "Números"
+  },
+  "games": {
+    "magicKeyboard": "Teclado mágico",
+    "letterSound": "¿Qué letra suena?",
+    "firstLetter": "¿Con qué empieza?",
+    "howToWrite": "¿Cómo se escribe?",
+    "letterPairs": "Parejas de letras",
+    "syllables": "Junta sílabas",
+    "buildWord": "Forma la palabra",
+    "countAndPress": "Cuenta y pulsa",
+    "fillBasket": "Llena la cesta",
+    "connectDots": "Une los puntos"
+  },
+  "common": {
+    "home": "Volver al inicio",
+    "listen": "Escuchar otra vez",
+    "round": "Ronda {{n}} de {{total}}",
+    "great": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Bravo!"
+    ],
+    "tryAgain": "¡Casi! Prueba otra vez.",
+    "finished": "¡Lo has conseguido!",
+    "finishedSay": "¡Lo has conseguido! Has ganado {{n}} estrellas.",
+    "again": "Pulsa INTRO para jugar otra vez",
+    "escHome": "ESC para volver"
+  },
+  "magicKeyboard": {
+    "prompt": "Pulsa cualquier letra o número",
+    "promptSay": "¡Pulsa cualquier letra o número del teclado!",
+    "letterSay": "{{letter}}. {{letter}} de {{word}}",
+    "of": "{{letter}} de"
+  },
+  "letterSound": {
+    "prompt": "Escucha. ¿Qué letra es?",
+    "say": "¿Qué letra suena así? {{sound}}... como en {{word}}.",
+    "pressKey": "Pulsa la letra en tu teclado",
+    "repeat": "ESPACIO para volver a escuchar",
+    "wrongSay": "Esa es la {{letter}}. ¡Prueba otra vez!",
+    "rightSay": "{{great}} {{letter}} de {{word}}."
+  },
+  "count": {
+    "countPrompt": "Pulsa ESPACIO para contar",
+    "askPrompt": "¿Cuántas {{things}} hay?",
+    "askSay": "¿Cuántas {{things}} hay? Escribe el número.",
+    "introSay": "Vamos a contar {{things}}. Pulsa espacio para contar cada una.",
+    "typeNumber": "Escribe el número en el teclado",
+    "counted": "Llevas {{n}}",
+    "rightSay": "{{great}} Hay {{n}} {{things}}.",
+    "wrongSay": "Mmm, no son {{n}}. ¡Cuenta otra vez conmigo!",
+    "countAgain": "Pulsa ESPACIO para contar"
+  },
+  "parents": {
+    "title": "Zona de padres",
+    "lockLabel": "Zona de padres: mantén pulsado 3 segundos",
+    "hold": "Mantén pulsado…",
+    "settings": "Ajustes",
+    "language": "Idioma / Language",
+    "letterCase": "Letras",
+    "upper": "MAYÚSCULAS",
+    "lower": "minúsculas",
+    "both": "Ambas",
+    "voice": "Voz de Pixi",
+    "keyHint": "Pista de tecla",
+    "maxNumber": "Números hasta",
+    "yes": "Sí",
+    "no": "No",
+    "progress": "Progreso",
+    "stars": "Estrellas ganadas",
+    "voiceInfo": "Voz usada: {{voice}}",
+    "noVoice": "No se ha encontrado una voz en este idioma. Instala voces del sistema o usa Chrome.",
+    "testVoice": "Probar voz",
+    "testSay": "¡Hola! Soy Pixi.",
+    "reset": "Borrar progreso",
+    "back": "Volver",
+    "robotVoice": "Esta voz puede sonar robótica. Para la mejor voz, usa Google Chrome con internet."
+  },
+  "firstLetter": {
+    "prompt": "¿Con qué letra empieza?",
+    "say": "¿Con qué letra empieza {{word}}?",
+    "rightSay": "{{great}} {{word}} empieza por {{letter}}.",
+    "wrongSay": "{{word}} no empieza por {{letter}}. Escucha: {{word}}.",
+    "pressKey": "Pulsa la letra en tu teclado",
+    "repeat": "ESPACIO para volver a escuchar"
+  },
+  "howToWrite": {
+    "prompt": "Pulsa una letra o un número",
+    "letterSay": "Así se escribe la {{letter}}.",
+    "digitSay": "Así se escribe el {{n}}.",
+    "repeat": "ESPACIO para verlo otra vez",
+    "again": "Otra vez",
+    "slower": "Más despacio",
+    "faster": "Normal",
+    "strokes": "{{n}} trazos",
+    "oneStroke": "1 trazo"
+  },
+  "letterPairs": {
+    "prompt": "Busca las parejas: letra grande y letra pequeña",
+    "hint": "Flechas para moverte · INTRO para dar la vuelta",
+    "introSay": "Busca las parejas: la letra grande con su letra pequeña. Usa las flechas y pulsa intro.",
+    "matchSay": "¡Pareja! {{letter}} grande y {{letter}} pequeña.",
+    "noMatchSay": "No son pareja. ¡Recuerda dónde están!"
+  },
+  "syllables": {
+    "prompt": "Lee las sílabas. ¿Qué dibujo es?",
+    "introSay": "Lee conmigo: {{parts}}. ¿Qué dibujo es?",
+    "hint": "ESPACIO para escuchar · flechas o 1, 2, 3 para elegir · INTRO",
+    "rightSay": "{{great}} {{parts}}: ¡{{word}}!",
+    "wrongSay": "Eso es {{word}}. ¡Prueba otra vez!"
+  },
+  "buildWord": {
+    "promptOne": "Escribe la letra que falta",
+    "promptAll": "Escribe la palabra entera",
+    "sayOne": "{{word}}. ¿Qué letra falta?",
+    "sayAll": "{{word}}. ¡Escríbela con el teclado!",
+    "rightSay": "{{great}} {{word}}.",
+    "wrongSay": "Esa es la {{letter}}. Escucha: {{word}}.",
+    "repeat": "ESPACIO para volver a escuchar"
+  },
+  "fillBasket": {
+    "prompt": "Pon {{n}} {{things}} en la cesta",
+    "say": "Pon {{n}} {{things}} en la cesta. Pulsa espacio para echar una, e intro cuando termines.",
+    "hint": "ESPACIO: echar · BORRAR: quitar · INTRO: ¡listo!",
+    "rightSay": "{{great}} Hay {{n}} {{things}} en la cesta.",
+    "tooFew": "Hay {{have}}. ¡Faltan {{diff}}!",
+    "tooMany": "Hay {{have}}. Sobran {{diff}}. Pulsa borrar para quitar.",
+    "inBasket": "En la cesta: {{n}}"
+  },
+  "connectDots": {
+    "prompt": "Pulsa los números en orden",
+    "firstSay": "Une los puntos. Pulsa el 1.",
+    "nextSay": "Ahora el {{n}}.",
+    "wrongSay": "Ese es el {{n}}. Busca el {{next}}.",
+    "doneSay": "{{great}} ¡Es {{shape}}!",
+    "hint": "Busca el número {{n}}",
+    "closing": "¡Ya casi! Pulsa el {{n}}"
+  }
+}
